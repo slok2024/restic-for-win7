@@ -1,8 +1,4 @@
-restic for win7
-
-<img width="902" height="784" alt="image" src="https://github.com/user-attachments/assets/9be1ccd6-d7e3-4baf-90e6-19a782c54e33" />
-
-使用go1.25.6魔改版进行编译，支持win7系统。使用python制作了ui界面方便操作。
+<img width="1408" height="934" alt="image" src="https://github.com/user-attachments/assets/200077a7-03d3-425d-8375-a6ff214fea25" />
 
 Restic 是一个现代化的、开源的备份程序。它的核心目标是：快速、高效、安全。
 
